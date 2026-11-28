@@ -152,7 +152,7 @@ I'm always open to connecting with fellow developers, learning new technologies,
 
 <div align="center">
 
-<a href="linkedin.com/in/nandhanapushpakaran">
+<a href="https://www.linkedin.com/in/nandhanapushpakaran">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-8B68B8?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
